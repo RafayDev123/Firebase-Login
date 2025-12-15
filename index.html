@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Authentication</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="auth-container">
+    <h2>Welcome Back</h2>
+    <p class="subtitle">Sign in or create an account</p>
+
+    <div class="input-group">
+      <label>Email</label>
+      <input type="email" id="email" placeholder="Enter your email">
+    </div>
+
+    <div class="input-group">
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter your password">
+    </div>
+
+    <button class="btn primary" onclick="SignUp()">Sign Up</button>
+    <button class="btn outline" onclick="SignIn()">logIn</button>
+  </div>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-auth-compat.js"></script>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyCP29-5jtIT9FQqKifreY5YfDbjQrABHX0",
+      authDomain: "royal-taj-acefc.firebaseapp.com",
+      projectId: "royal-taj-acefc",
+      storageBucket: "royal-taj-acefc.firebasestorage.app",
+      messagingSenderId: "26199171484",
+      appId: "1:26199171484:web:a6c45bace0ed9bc89e2859"
+    };
+    firebase.initializeApp(firebaseConfig);
+  </script>
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <script src="app.js"></script>
+  <script src="signin.js"></script>
+</body>
+</html>
